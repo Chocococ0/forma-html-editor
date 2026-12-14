@@ -1,6 +1,8 @@
 # Forma HTML Editor · 可视化 HTML 编辑器
 
 Forma HTML Editor 是一个在浏览器里运行的可视化编辑器。打开本地 HTML 文件，在画布上点击元素即可编辑文字、图片和样式。边改边看对应的 HTML 代码，完成后可以导出网页文件。
+<img width="1919" height="1199" alt="image" src="https://github.com/user-attachments/assets/b8c6d2cc-8567-45a9-9f94-4c202f5711a3" />
+
 
 ## 快速开始
 
@@ -9,19 +11,15 @@ Forma HTML Editor 是一个在浏览器里运行的可视化编辑器。打开�
 3. 点击元素查看样式和属性。拖动选框上的紫色「拖动」手柄可移动元素，双击文字或点击画布下方「编辑文字」可修改文本框和段落。
 4. 在底部「实时代码」中点击「编辑代码」，修改当前元素的 HTML 后点击「应用代码」。点击右侧的展开图标可编辑完整 HTML。完成后，点击右上角「导出 HTML」。
 
-## 功能
+## 应有尽有的功能
 
 - **画布和图层**：选择元素、查看实时 HTML、调整图层顺序和对齐方式。可按实际尺寸适配受支持的 HTML 幻灯片，并通过页码旁的按钮翻页。
 - **图文编辑**：插入图片、文本框和贴纸，在画布上拖动、缩放。图片支持等比例缩放和替换。
+- <img width="900" height="48" alt="image" src="https://github.com/user-attachments/assets/e9ccd8e9-4407-414b-b95f-908c2374956c" />
 - **文字排版**：用 A− / A+ 快速调整字号，也可设置字体、颜色和行距。支持标题、列表、表格、链接、查找替换与格式刷。
+- <img width="1203" height="45" alt="image" src="https://github.com/user-attachments/assets/8c506b5f-c104-4616-870e-586426fc5ec3" />
 - **字体库**：预览和下载内置字体，导入本地字体，并将应用的字体嵌入导出的 HTML。
 - **保存与导出**：支持撤销重做、本机草稿、HTML 导出，以及通过浏览器打印或另存 PDF。
-
-## 部署到 GitHub Pages
-
-把 `index.html`、`README.md` 和 `.nojekyll` 放到仓库的 `main` 分支根目录。在 **Settings → Pages** 中，选择 **Deploy from a branch**，将分支设为 **main**、目录设为 **/(root)**，然后保存。发布成功后，点击 **Visit site** 即可访问。
-
-建议仓库名为 `forma-html-editor`，对应的默认站点地址为 `https://你的用户名.github.io/forma-html-editor/`。更新根目录下的 `index.html` 后，GitHub Pages 会重新部署。编辑器是单文件静态网页，无需构建步骤或后端服务。[GitHub Pages 发布设置](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
 
 ## 本地文件与兼容性
 
